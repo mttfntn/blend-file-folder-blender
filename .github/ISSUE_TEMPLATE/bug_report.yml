@@ -1,0 +1,74 @@
+name: Bug report
+description: Something does not work as described in the README
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the [README](https://github.com/mttfntn/blend-file-folder-blender#readme) first (especially "Good to know"), and whether an issue for the same problem already exists.
+
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version
+      description: Help › About Blender. Blend File Folder supports Blender 5.3 and newer.
+      placeholder: "5.3.0"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Blend File Folder version
+      description: Shown in Edit › Preferences › Get Extensions › Blend File Folder
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: input
+    id: desktop
+    attributes:
+      label: Linux desktop and file manager
+      description: Linux only, e.g. GNOME with Files, KDE with Dolphin. The add-on uses xdg-open, which opens your default file manager.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you clicked, what opened (or didn't), the message in the status bar, and what you expected instead. Where is the .blend saved (local disk, network drive, cloud-synced folder, external drive)? Does its path contain unusual characters such as commas?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, in order, starting from a new file if possible.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots
+      description: A screenshot of the top bar and of the window that opened helps a lot.
+
+  - type: textarea
+    id: console
+    attributes:
+      label: Error messages
+      description: The message in Blender's status bar, messages in the system console (Window › Toggle System Console on Windows; the terminal Blender was started from on macOS and Linux), or any Blender error.
+      render: shell
