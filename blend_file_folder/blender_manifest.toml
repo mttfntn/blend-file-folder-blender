@@ -1,0 +1,24 @@
+schema_version = "1.0.0"
+
+id = "blend_file_folder"
+version = "1.0.0"
+name = "Blend File Folder"
+tagline = "Opens the folder of the current .blend file"
+maintainer = "Matteo Fontana <matteofontana@mttfntn.com>"
+type = "add-on"
+
+website = "https://www.mttfntn.com"
+
+tags = ["System"]
+
+blender_version_min = "5.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Matteo Fontana",
+]
+
+[permissions]
+files = "Opens the current .blend file's folder in the file browser"
